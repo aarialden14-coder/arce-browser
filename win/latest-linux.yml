@@ -1,12 +1,12 @@
-version: 1.29.1
+version: 1.29.2
 files:
-  - url: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-1.29.1.AppImage
-    sha512: Po1RdV4bA34hGBG+gZq/k+x/jLZeHfoJ4OVqxfGDz4PMfifLzYYuA2GXgS6ulbw74M1JGr35JIQkI4rOm05PmQ==
-    size: 103040040
-    blockMapSize: 107580
-  - url: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-1.29.1.deb
-    sha512: aR6VLgRPss0+6y3n+9lUMDuhz0oT/vgdJuKt7IBTMM2ltVpMWajxkgkFTbdCozul0FzS2M8zjbqEuXi/FyzLVA==
-    size: 92017198
-path: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-1.29.1.AppImage
-sha512: Po1RdV4bA34hGBG+gZq/k+x/jLZeHfoJ4OVqxfGDz4PMfifLzYYuA2GXgS6ulbw74M1JGr35JIQkI4rOm05PmQ==
-releaseDate: '2026-11-20T15:47:45.712Z'
+  - url: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-1.29.2.AppImage
+    sha512: FGQSDy0/+CZHSpbb2qSdw8+ya5ku1iqDZCfB9SCcrpWv0oik0NgBduQO3kB3XOIMDLtluCE0FG6399iH0xyeDA==
+    size: 103040018
+    blockMapSize: 107558
+  - url: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-1.29.2.deb
+    sha512: EJ96e/fcncGWcd+U+8ZPsos+xjrYaptO/y3XmakeI8nvGQMDGBN3upy8My3fdX1Nbnw1WSv/w0soaGZcxKSxqw==
+    size: 92006842
+path: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-1.29.2.AppImage
+sha512: FGQSDy0/+CZHSpbb2qSdw8+ya5ku1iqDZCfB9SCcrpWv0oik0NgBduQO3kB3XOIMDLtluCE0FG6399iH0xyeDA==
+releaseDate: '2026-12-10T19:43:55.537Z'

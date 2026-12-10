@@ -1,10 +1,10 @@
 {
-  "version": "1.29.1",
-  "url": "https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-1.29.1.zip",
-  "notes": "Mac: the Chrome Web Store now offers a one-click switch to the Chromium version of Arce, which can install Chrome extensions (also in Extensions > Switch to Chromium). Your tabs, bookmarks, passwords, logins and settings come along.",
+  "version": "1.29.2",
+  "url": "https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-1.29.2.zip",
+  "notes": "The sidebar is easy to read over live wallpapers now: a soft frosted shade sits behind it and tab names are brighter, so text stays clear even when the wallpaper is bright or busy.",
   "macChromium": {
-    "version": "1.29.1",
-    "url": "https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-Chromium-Mac-1.29.1.zip",
-    "notes": "Mac: the Chrome Web Store now offers a one-click switch to the Chromium version of Arce, which can install Chrome extensions (also in Extensions > Switch to Chromium). Your tabs, bookmarks, passwords, logins and settings come along."
+    "version": "1.29.2",
+    "url": "https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-Chromium-Mac-1.29.2.zip",
+    "notes": "The sidebar is easy to read over live wallpapers now: a soft frosted shade sits behind it and tab names are brighter, so text stays clear even when the wallpaper is bright or busy."
   }
 }

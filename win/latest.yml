@@ -1,7 +1,7 @@
-version: 1.29.1
+version: 1.29.2
 files:
-  - url: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-Setup-1.29.1.exe
-    sha512: OCLh4gcylwoG9sIm3knEVURfkdWMEHza0gDgJxryEDEo4y5AQv7lrOqycjAXmHwLN9O4MAiPEff5F5xoB/G4gg==
-path: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.1/Arce-Setup-1.29.1.exe
-sha512: OCLh4gcylwoG9sIm3knEVURfkdWMEHza0gDgJxryEDEo4y5AQv7lrOqycjAXmHwLN9O4MAiPEff5F5xoB/G4gg==
-releaseDate: '2026-11-20T15:43:54.249Z'
+  - url: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-Setup-1.29.2.exe
+    sha512: RySHR2vvIr+k8UM4kqMzy6+Pr38EJzT3YCVM4RuROIv/T97Dm258MQ/ZKAverKj3hkwaXWwcjiusSLJtSqes9Q==
+path: https://github.com/aarialden14-coder/arce-browser/releases/download/v1.29.2/Arce-Setup-1.29.2.exe
+sha512: RySHR2vvIr+k8UM4kqMzy6+Pr38EJzT3YCVM4RuROIv/T97Dm258MQ/ZKAverKj3hkwaXWwcjiusSLJtSqes9Q==
+releaseDate: '2026-12-10T19:40:00.941Z'
